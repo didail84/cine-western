@@ -1,7 +1,7 @@
 {
   "name": "cine-western",
   "productName": "Ciné Western",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Catalogue et gestionnaire de films western : catalogue, collection, journal, listes et sagas, quiz, statistiques.",
   "author": {
     "name": "Didier Beltran"
@@ -16,6 +16,8 @@
   },
   "scripts": {
     "start": "electron .",
+    "test": "electron . --banc-essai --no-sandbox",
+    "figer": "electron . --banc-essai --figer --no-sandbox",
     "dist": "electron-builder --publish never",
     "dist:win": "electron-builder --win --publish never",
     "dist:mac": "electron-builder --mac --publish never",
