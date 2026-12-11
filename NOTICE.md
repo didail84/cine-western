@@ -1,6 +1,6 @@
 # Mentions et licences
 
-Le **code** de Ciné Western est publié sous licence MIT (voir `LICENSE`).
+Le **code** de Ciné Western est la propriété de Didier Beltran, tous droits réservés (voir `LICENSE`). Les composants ci-dessous gardent leur propre licence.
 
 ## Données du catalogue — `app/catalogue.js`
 
