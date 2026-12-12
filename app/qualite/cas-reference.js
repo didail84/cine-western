@@ -13,7 +13,7 @@
 
   Q.config({
     logiciel: 'Ciné Western',
-    version: '1.1.0',
+    version: '1.2.0',
     depot: 'didail84/cine-western',
     couleur: '#2C5DA8',
     sources: [
